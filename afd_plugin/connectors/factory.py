@@ -130,6 +130,15 @@ AFDConnectorFactory.register_connector(
     ),
 )
 AFDConnectorFactory.register_connector(
+    "NixlEPM2NAFDConnector",
+    "afd_plugin.connectors.gpu.nixl_ep_m2n.connector",
+    "NixlEPM2NAFDConnector",
+    attention_moe_runner=(
+        "afd_plugin.model_executor.ffn.remote",
+        "AFDRoutedExpertsMoERunner",
+    ),
+)
+AFDConnectorFactory.register_connector(
     "CAMP2pAFDConnector",
     "afd_plugin.connectors.npu.camp2p",
     "CAMP2pAFDConnector",
